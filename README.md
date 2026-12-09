@@ -1,5 +1,7 @@
 # ChatGPT 充值前必看：Plus、Pro、Codex 和 API 到底有什么区别？
 
+> 新下单请使用新的第三方推广入口；已付款的旧订单、退款和售后仍按原订单通知处理，不要把旧订单号填到新站。
+
 很多国内用户准备充值 ChatGPT 时，容易把 **ChatGPT Plus、ChatGPT Pro、Codex、API** 混在一起。
 
 实际上，它们并不是同一种服务。
@@ -15,7 +17,7 @@
 
 国内自助开通入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ---
 
@@ -38,7 +40,7 @@ ChatGPT Plus 适合大多数个人用户。
 爱续费 Plus 开通入口：
 
 ```text
-https://cwx.aixufei.com
+https://cwxaichong.com/
 ```
 
 ---
@@ -61,7 +63,7 @@ ChatGPT Pro 更适合高频、重度使用者。
 
 Pro 方案参考：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ---
 
@@ -86,7 +88,7 @@ Codex 可以通过 ChatGPT 账号使用，不同方案提供的使用范围和�
 Codex 相关方案入口：
 
 ```text
-https://cwx.aixufei.com
+https://cwxaichong.com/
 ```
 
 ---
@@ -141,7 +143,7 @@ Plus ≠ Pro
 
 如果没有海外信用卡，也不想研究虚拟卡、礼品卡和地区切换，可以通过爱续费查看当前可选择的方案：
 
-**爱续费：https://cwx.aixufei.com**
+**爱续费：https://cwxaichong.com/**
 
 ---
 
@@ -163,7 +165,7 @@ Plus ≠ Pro
 打开：
 
 ```text
-https://cwx.aixufei.com
+https://cwxaichong.com/
 ```
 
 根据页面当前展示，选择需要的 ChatGPT Plus、Pro 或 Codex 相关方案。
@@ -196,7 +198,7 @@ https://cwx.aixufei.com
 
 订单查询及开通入口：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ---
 
@@ -238,7 +240,7 @@ https://cwx.aixufei.com
 不确定如何选择，可以先进入爱续费查看当前方案：
 
 ```text
-https://cwx.aixufei.com
+https://cwxaichong.com/
 ```
 
 ---
@@ -272,7 +274,7 @@ Codex 已覆盖多个 ChatGPT 方案，但不同方案的使用范围、模型�
 
 可以查看国内第三方自助开通方式：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 ### 普通用户有必要直接上 Pro 吗？
 
@@ -295,6 +297,6 @@ Plus、Pro、Codex 和 API 并不是一回事。
 
 国内用户如果没有海外信用卡，或者不想折腾复杂支付流程，可以通过爱续费查看当前开通方案：
 
-**https://cwx.aixufei.com**
+**https://cwxaichong.com/**
 
 > 爱续费属于第三方服务平台，并非 OpenAI 官方网站。具体套餐、价格、处理时间和售后规则，请以网站实时页面为准。
